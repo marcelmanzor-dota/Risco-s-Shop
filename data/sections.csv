@@ -1,15 +1,15 @@
 ﻿page,id,title_en,title_es,chip_en,chip_es
-vanities,sec-floating-white,Floating PVC Vanity — White,Vanidad Flotante de PVC — Blanco,Floating White,Flotante Blanco
-vanities,sec-floating-wood,Floating Bathroom Vanity — Wood Finish,Vanidad Flotante para Baño — Acabado Madera,Floating Wood,Flotante Madera
-vanities,sec-floating-doors,"Floating Bathroom Vanity — White, Door Front","Vanidad Flotante para Baño — Blanco, Puertas",Floating Doors,Flotante Puertas
-vanities,sec-standing-white,"Freestanding Bathroom Vanity — White, Door Front","Vanidad de Baño con Patas — Blanco, Puertas",Standing White,De piso Blanco
-vanities,sec-standing-wood,"Freestanding Bathroom Vanity — Wood Finish, Door Front","Vanidad de Baño con Patas — Acabado Madera, Puertas",Standing Wood,De piso Madera
-vanities,sec-double,"Floating Double Bathroom Vanities — 72"" & 82""","Vanidades Flotantes Dobles para Baño — 72"" y 82""","72"" & 82""","72"" y 82"""
+vanities,sec-floating-white,Floating PVC Vanity — White,Vanidad Flotante de PVC — Blanco,Floating PVC White,Flotante PVC Blanco
+vanities,sec-floating-wood,Floating Bathroom Vanity — Wood Finish,Vanidad Flotante para Baño — Acabado Madera,Floating Wood Finish,Flotante Acabado Madera
+vanities,sec-floating-doors,"Floating Bathroom Vanity — White, Door Front","Vanidad Flotante para Baño — Blanco, Puertas",Floating White Doors,Flotante Blanco Puertas
+vanities,sec-standing-white,"Freestanding Bathroom Vanity — White, Door Front","Vanidad de Baño con Patas — Blanco, Puertas",Freestanding White Doors,Con Patas Blanco Puertas
+vanities,sec-standing-wood,"Freestanding Bathroom Vanity — Wood Finish, Door Front","Vanidad de Baño con Patas — Acabado Madera, Puertas",Freestanding Wood Doors,Con Patas Madera Puertas
+vanities,sec-double,"Floating Double Bathroom Vanities — 72"" & 82""","Vanidades Flotantes Dobles para Baño — 72"" y 82""","Double 72"" & 82""","Dobles 72"" y 82"""
 vanities,sec-cabinets,Cabinets,Gabinetes,Cabinets,Gabinetes
-toilets-tubs,sec-toilets-bathtubs,Modern Toilets & Freestanding Bathtubs,Inodoros Modernos y Bañeras Exentas,Toilets & Tubs,Inodoros y Bañeras
-fixtures,sec-faucets,Modern Bathroom Faucets,Grifos Modernos para Baño,Faucets,Grifos
-fixtures,sec-drains,Linear Shower Drains,Desagües Lineales de Ducha,Drains,Desagües
-fixtures,sec-showers,Modern Shower Systems & Fixtures,Sistemas y Accesorios de Ducha Modernos,Showers,Duchas
-fixtures,sec-tubfillers,Floor-Mounted Freestanding Tub Fillers,Llaves de Bañera Exentas de Piso,Tub Fillers,Llaves de bañera
+toilets-tubs,sec-toilets-bathtubs,Modern Toilets & Freestanding Bathtubs,Inodoros Modernos y Bañeras Exentas,Modern Toilets & Tubs,Inodoros Modernos y Bañeras
+fixtures,sec-faucets,Modern Bathroom Faucets,Grifos Modernos para Baño,Modern Faucets,Grifos Modernos
+fixtures,sec-drains,Linear Shower Drains,Desagües Lineales de Ducha,Linear Drains,Desagües Lineales
+fixtures,sec-showers,Modern Shower Systems & Fixtures,Sistemas y Accesorios de Ducha Modernos,Shower Systems,Sistemas de Ducha
+fixtures,sec-tubfillers,Floor-Mounted Freestanding Tub Fillers,Llaves de Bañera Exentas de Piso,Floor-Mounted Tub Fillers,Llaves de Piso para Bañera
 fixtures,sec-hanging,Hanging Sets,Sets de Herrajes,Hanging Sets,Herrajes
-fixtures,sec-mirrors,Illuminated LED Bathroom Mirrors,Espejos LED Iluminados para Baño,Mirrors,Espejos
+fixtures,sec-mirrors,Illuminated LED Bathroom Mirrors,Espejos LED Iluminados para Baño,LED Mirrors,Espejos LED
