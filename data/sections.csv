@@ -1,10 +1,10 @@
 ﻿page,id,title_en,title_es,chip_en,chip_es
-vanities,sec-floating-white,Floating Vanity — White,Vanidad Flotante — Blanco,Floating White,Flotante Blanco
-vanities,sec-floating-wood,Floating Vanity — Wood,Vanidad Flotante — Color madera,Floating Wood,Flotante Madera
-vanities,sec-floating-doors,"Floating Vanity — White, Door Front","Vanidad Flotante — Blanco, Puertas",Floating Doors,Flotante Puertas
-vanities,sec-standing-white,"Freestanding Vanity — White, Door Front","Vanidad con Patas — Blanco, Puertas",Standing White,De piso Blanco
-vanities,sec-standing-wood,"Freestanding Vanity — Wood, Door Front","Vanidad con Patas — Color madera, Puertas",Standing Wood,De piso Madera
-vanities,sec-double,"Double Vanities — 72"" & 82""","Vanidades Dobles — 72"" y 82""","72"" & 82""","72"" y 82"""
+vanities,sec-floating-white,Floating PVC Vanity — White,Vanidad Flotante de PVC — Blanco,Floating White,Flotante Blanco
+vanities,sec-floating-wood,Floating Bathroom Vanity — Wood Finish,Vanidad Flotante para Baño — Acabado Madera,Floating Wood,Flotante Madera
+vanities,sec-floating-doors,"Floating Bathroom Vanity — White, Door Front","Vanidad Flotante para Baño — Blanco, Puertas",Floating Doors,Flotante Puertas
+vanities,sec-standing-white,"Freestanding Bathroom Vanity — White, Door Front","Vanidad de Baño con Patas — Blanco, Puertas",Standing White,De piso Blanco
+vanities,sec-standing-wood,"Freestanding Bathroom Vanity — Wood Finish, Door Front","Vanidad de Baño con Patas — Acabado Madera, Puertas",Standing Wood,De piso Madera
+vanities,sec-double,"Floating Double Bathroom Vanities — 72"" & 82""","Vanidades Flotantes Dobles para Baño — 72"" y 82""","72"" & 82""","72"" y 82"""
 vanities,sec-cabinets,Cabinets,Gabinetes,Cabinets,Gabinetes
 toilets-tubs,sec-toilets-bathtubs,Toilets & Bathtubs,Inodoros y Bañeras,Toilets & Tubs,Inodoros y Bañeras
 fixtures,sec-faucets,Faucets,Grifos,Faucets,Grifos
